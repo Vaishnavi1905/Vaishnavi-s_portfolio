@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0a0a0a;
+  --color-foreground: #ededed;
+  --color-primary: #10b981;
+  --color-secondary: #3b82f6;
+  --color-card: #171717;
+  --color-border: #262626;
+  --color-accent: #8b5cf6;
+  --font-sans: "Inter", sans-serif;
+  --font-outfit: "Outfit", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    @apply antialiased selection:bg-primary/30;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.1)] transition-all duration-500;
+  }
+  .glass:hover {
+    @apply bg-white/10 border-white/20 shadow-[0_8px_40px_rgba(16,185,129,0.15)];
+  }
+}
